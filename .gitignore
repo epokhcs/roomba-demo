@@ -50,11 +50,6 @@ htmlcov/
 
 # Project specific
 SIMPLE/logs/*.json
-SIMPLE/videos/*.mp4
-SIMPLE/videos/*.avi
-SIMPLE/videos/*.gif
-*.mp4
-*.gif
 
 # Jupyter
 .ipynb_checkpoints
